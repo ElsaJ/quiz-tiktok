@@ -25,3 +25,6 @@
 | 2026-11-16 18:00 | Maths | Terminale | quiz/2026-11-16-maths-terminale.json |
 | 2026-11-18 18:00 | SVT | Seconde | quiz/2026-11-18-svt-seconde.json |
 | 2026-11-19 18:00 | SES | Terminale | quiz/2026-11-19-ses-terminale.json |
+| 2026-11-30 18:00 | Histoire-géo | Première | quiz/2026-11-30-histoire-geo-premiere.json |
+| 2026-12-02 18:00 | Français | Seconde | quiz/2026-12-02-francais-seconde.json |
+| 2026-12-03 18:00 | Philo | Terminale | quiz/2026-12-03-philo-terminale.json |
