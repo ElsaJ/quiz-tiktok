@@ -1,0 +1,74 @@
+{
+ "matiere": "Histoire-géo",
+ "niveau": "Seconde",
+ "fond": "histoire-geo.png",
+ "musique": 3,
+ "programme": "Seconde – Histoire, thème 2 « XVe-XVIe siècles : un nouveau rapport au monde, un temps de mutation intellectuelle », ch. 1 « L'ouverture atlantique : les conséquences de la découverte du \"Nouveau Monde\" » (points de passage : l'or et l'argent des Amériques, Las Casas et la controverse de Valladolid), thème qui suit le thème 1 sur la Méditerranée (sept.-oct.) et la géographie de novembre dans la progression APHG – BO spécial n°1 du 22 janvier 2019, toujours en vigueur en 2026-2027",
+ "questions": [
+  {
+   "q": "En quelle année Christophe Colomb atteint-il l'Amérique ?",
+   "options": [
+    "1453",
+    "1492",
+    "1515"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Quel navigateur portugais atteint l'Inde par la mer en 1498 ?",
+   "options": [
+    "Vasco de Gama",
+    "Magellan",
+    "Cortés"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Quel conquistador fait tomber l'Empire aztèque ?",
+   "options": [
+    "Pizarro",
+    "Colomb",
+    "Hernán Cortés"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Quelle était la capitale de l'Empire aztèque ?",
+   "options": [
+    "Cuzco",
+    "Tenochtitlan",
+    "Lima"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Quelle ville espagnole a le monopole du commerce avec l'Amérique ?",
+   "options": [
+    "Séville",
+    "Madrid",
+    "Barcelone"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Quelle mine des Andes fournit d'énormes quantités d'argent ?",
+   "options": [
+    "Ouro Preto",
+    "Kimberley",
+    "Potosí"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Qui défend les Amérindiens lors de la controverse de Valladolid ?",
+   "options": [
+    "Sepúlveda",
+    "Las Casas",
+    "Charles Quint"
+   ],
+   "bonne": 1
+  }
+ ],
+ "bonus": "Pourquoi tant d'Amérindiens sont-ils morts après la conquête ? Explique !",
+ "fin": "réponds en commentaire et abonne-toi pour plus de quiz !"
+}

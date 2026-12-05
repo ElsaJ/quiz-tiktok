@@ -1,0 +1,74 @@
+{
+ "matiere": "SES",
+ "niveau": "Terminale",
+ "fond": "ses.png",
+ "musique": 1,
+ "programme": "Terminale spécialité SES – Sociologie, « Quelles sont les caractéristiques contemporaines et les facteurs de la mobilité sociale ? » (mobilité intergénérationnelle, ascendante/descendante, tables de destinée et de recrutement, mobilité structurelle, fluidité sociale), chapitre traité de novembre aux vacances de Noël dans la progression commune SES Terminale 2025-2026 de l'académie de Martinique (le commerce international étant placé en janvier) – programme de terminale, BO spécial n°8 du 25 juillet 2019 réécrit en 2024, en vigueur en 2026-2027",
+ "questions": [
+  {
+   "q": "Un fils d'ouvrier devenu cadre connaît une mobilité…",
+   "options": [
+    "Ascendante",
+    "Descendante",
+    "Horizontale"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Une table de destinée répond à la question…",
+   "options": [
+    "D'où viennent-ils ?",
+    "Que deviennent-ils ?",
+    "Combien gagnent-ils ?"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "La mobilité due à l'évolution de la structure des emplois est dite…",
+   "options": [
+    "Nette",
+    "Horizontale",
+    "Structurelle"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "La fluidité sociale mesure…",
+   "options": [
+    "L'égalité des chances",
+    "Le niveau de vie",
+    "Le taux de chômage"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Occuper une position sociale inférieure à celle de ses parents, c'est le…",
+   "options": [
+    "Chômage",
+    "Déclassement",
+    "Paradoxe d'Anderson"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "La mobilité intergénérationnelle compare la position d'un individu à celle…",
+   "options": [
+    "De son conjoint",
+    "De ses collègues",
+    "De ses parents"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "En France, quel organisme mesure la mobilité sociale avec l'enquête FQP ?",
+   "options": [
+    "L'OCDE",
+    "La Banque de France",
+    "L'INSEE"
+   ],
+   "bonne": 2
+  }
+ ],
+ "bonus": "Le diplôme garantit-il l'ascension sociale ? Donne ton avis !",
+ "fin": "réponds en commentaire et abonne-toi pour plus de quiz !"
+}

@@ -3,7 +3,7 @@
  "niveau": "Première",
  "fond": "maths.png",
  "musique": 2,
- "programme": "Première spécialité (nouveau programme 2026) – Algèbre : suites arithmétiques et géométriques (relation de récurrence, terme général, somme 1+2+…+n, sens de variation, modélisation d'évolutions), chapitre traité après le second degré de septembre-octobre (période 2 de la progression 2026-2027 de preparemescours.fr ; excellence-maths.fr : second degré et suites en début d'année) – arrêté du 26-02-2026, BO n°14 du 2 avril 2026",
+ "programme": "Première spécialité (nouveau programme) – Algèbre, « Suites numériques, modèles discrets » : suites arithmétiques et géométriques (terme général, 1+2+…+n, 1+q+…+qⁿ, sens de variation, évolutions à taux constant), placé avant le second degré dans la partie Algèbre du programme ; chapitre de premier trimestre (progressions 2026-2027 preparemescours.fr, excellence-maths.fr) – arrêté publié au BO n°14 du 2 avril 2026 (texte relu sur ac-bordeaux.fr)",
  "questions": [
   {
    "q": "Dans une suite arithmétique de raison r, on passe d'un terme au suivant en…",
@@ -51,11 +51,11 @@
    "bonne": 1
   },
   {
-   "q": "Pour étudier les variations d'une suite, on étudie le signe de…",
+   "q": "Que vaut la somme 1 + 2 + 4 + 8 + 16 ?",
    "options": [
-    "u(n) + n",
-    "u(n) × n",
-    "u(n+1) − u(n)"
+    "32",
+    "30",
+    "31"
    ],
    "bonne": 2
   },

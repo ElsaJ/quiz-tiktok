@@ -93,3 +93,17 @@ Mise à jour des vidéos du 14 au 19/11 (relevé du 28/11) :
 | **Total** | | | **3 823** | **109** | **1** | **7** |
 
 Histoire-géo Seconde devient la vidéo la plus vue du mois (1 087) ; SES Terminale a le meilleur engagement (37 likes, 7 partages).
+
+## Bilan du 05/12/2026 — semaine du 30 novembre au 3 décembre 2026 (reprise après la panne Azure)
+
+| Matière | Niveau | Date | Vues | Likes | Commentaires | Partages |
+|---|---|---|---|---|---|---|
+| Histoire-géo | Première | 2026-11-30 | 616 | 13 | 0 | 2 |
+| Français | Seconde | 2026-12-02 | 642 | 11 | 0 | 0 |
+| Philo | Terminale | 2026-12-03 | 253 | 7 | 0 | 0 |
+| **Total** | | | **1 511** | **31** | **0** | **2** |
+
+Abonnés : 8 513 (30/11) → 8 554 (03/12, dernière valeur disponible), soit +41 (+109 depuis le 25/11).
+Meilleure vidéo en vues : Français Seconde (642) ; Histoire-géo Première : 2 partages. Philo Terminale n'a que 2 jours de recul. Seulement 3 vidéos (reprise le lundi 30/11).
+
+Mise à jour des vidéos du 14 au 19/11 (relevé du 05/12) : Histoire-géo Seconde 1 359 vues / 23 likes ; Français Première 886 / 24 ; Maths Terminale 820 / 19 / 1 commentaire ; SVT Seconde 438 / 16 ; SES Terminale 910 / 47 likes / 7 partages. Histoire-géo Seconde reste la vidéo la plus vue de la chaîne, SES Terminale la plus engageante.

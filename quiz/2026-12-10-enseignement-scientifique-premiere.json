@@ -1,0 +1,74 @@
+{
+ "matiere": "Enseignement scientifique",
+ "niveau": "Première",
+ "fond": "enseignement-scientifique.png",
+ "musique": 3,
+ "programme": "Première – Enseignement scientifique, thème 1 « Une longue histoire de la matière », 1.3 « Une structure complexe : la cellule vivante » (Hooke, théorie cellulaire, Virchow, membrane plasmique : bicouche lipidique et protéines, échelles du vivant), sous-partie qui clôt le thème 1 après les éléments chimiques et les cristaux (cf. quiz du 12/11 ; Eduscol, ressource « Focus sur la cellule, unité du vivant ») – programme d'enseignement scientifique de première, BO du 22 juin 2023, en vigueur en 2026-2027",
+ "questions": [
+  {
+   "q": "Qui observe le premier des « cellules » dans du liège en 1665 ?",
+   "options": [
+    "Robert Hooke",
+    "Louis Pasteur",
+    "Charles Darwin"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Selon la théorie cellulaire, tous les êtres vivants sont…",
+   "options": [
+    "Unicellulaires",
+    "Constitués de cellules",
+    "Formés de cristaux"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "« Toute cellule provient d'une cellule » : qui l'affirme en 1855 ?",
+   "options": [
+    "Hooke",
+    "Schwann",
+    "Virchow"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "La membrane plasmique est formée d'une double couche de…",
+   "options": [
+    "Glucides",
+    "Minéraux",
+    "Lipides"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Quel instrument a révélé la structure de la membrane plasmique ?",
+   "options": [
+    "La loupe",
+    "Le microscope électronique",
+    "Le télescope"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Quelle est la taille typique d'une cellule animale ?",
+   "options": [
+    "Environ 10 micromètres",
+    "Environ 1 millimètre",
+    "Environ 1 nanomètre"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Les lipides membranaires ont une tête hydrophile et une queue…",
+   "options": [
+    "Acide",
+    "Hydrophobe",
+    "Chargée"
+   ],
+   "bonne": 1
+  }
+ ],
+ "bonus": "Pourquoi a-t-il fallu le microscope pour découvrir la cellule ? Explique !",
+ "fin": "réponds en commentaire et abonne-toi pour plus de quiz !"
+}
