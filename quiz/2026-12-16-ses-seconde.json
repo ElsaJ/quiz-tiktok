@@ -1,0 +1,74 @@
+{
+ "matiere": "SES",
+ "niveau": "Seconde",
+ "fond": "ses.png",
+ "musique": 1,
+ "programme": "Seconde – SES, science économique, « Comment se forment les prix sur un marché ? » (offre, demande, courbes, prix d'équilibre, effets d'une taxe ou d'une subvention), 2e question d'économie du programme après « Comment crée-t-on des richesses et comment les mesure-t-on ? » (cf. quiz du 02/11) – programme de SES de seconde, BO spécial n°1 du 22 janvier 2019, en vigueur en 2026-2027",
+ "questions": [
+  {
+   "q": "Sur un marché, qui sont les offreurs ?",
+   "options": [
+    "Les acheteurs",
+    "Les vendeurs",
+    "L'État"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "En général, quand le prix d'un bien augmente, la quantité offerte…",
+   "options": [
+    "Augmente",
+    "Diminue",
+    "Ne change pas"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Si la demande dépasse l'offre, le prix a tendance à…",
+   "options": [
+    "Baisser",
+    "Rester stable",
+    "Monter"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "La courbe de demande est généralement…",
+   "options": [
+    "Croissante",
+    "Décroissante",
+    "Horizontale"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Une taxe sur les producteurs fait généralement…",
+   "options": [
+    "Monter le prix payé",
+    "Baisser le prix payé",
+    "Rien changer"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Une subvention versée aux producteurs les incite à…",
+   "options": [
+    "Produire moins",
+    "Produire plus",
+    "Fermer l'usine"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Le lieu, réel ou fictif, où se rencontrent l'offre et la demande s'appelle…",
+   "options": [
+    "Une entreprise",
+    "Une administration",
+    "Un marché"
+   ],
+   "bonne": 2
+  }
+ ],
+ "bonus": "Pourquoi les fraises sont-elles moins chères en été ? Explique avec l'offre et la demande !",
+ "fin": "réponds en commentaire et abonne-toi pour plus de quiz !"
+}

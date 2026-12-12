@@ -107,3 +107,21 @@ Abonnés : 8 513 (30/11) → 8 554 (03/12, dernière valeur disponible), soit +4
 Meilleure vidéo en vues : Français Seconde (642) ; Histoire-géo Première : 2 partages. Philo Terminale n'a que 2 jours de recul. Seulement 3 vidéos (reprise le lundi 30/11).
 
 Mise à jour des vidéos du 14 au 19/11 (relevé du 05/12) : Histoire-géo Seconde 1 359 vues / 23 likes ; Français Première 886 / 24 ; Maths Terminale 820 / 19 / 1 commentaire ; SVT Seconde 438 / 16 ; SES Terminale 910 / 47 likes / 7 partages. Histoire-géo Seconde reste la vidéo la plus vue de la chaîne, SES Terminale la plus engageante.
+
+## Bilan du 12/12/2026 — semaine du 5 au 10 décembre 2026
+
+| Matière | Niveau | Date | Vues | Likes | Commentaires | Partages |
+|---|---|---|---|---|---|---|
+| Maths | Première | 2026-12-05 | 231 | 2 | 0 | 0 |
+| Histoire-géo | Seconde | 2026-12-06 | 269 | 4 | 0 | 0 |
+| SES | Terminale | 2026-12-07 | 771 | 10 | 1 | 2 |
+| Physique-chimie | Seconde | 2026-12-09 | n.d. | n.d. | n.d. | n.d. |
+| Enseignement scientifique | Première | 2026-12-10 | n.d. | n.d. | n.d. | n.d. |
+| **Total (3 vidéos remontées)** | | | **1 271** | **16** | **1** | **2** |
+
+Physique-chimie Seconde (09/12) et Enseignement scientifique Première (10/12) : publiées (statut « Published » dans Metricool) mais pas encore remontées dans les analytics — à relever au prochain bilan.
+
+Abonnés : 8 586 (05/12) → 8 614 (08/12, dernière valeur disponible), soit +28 (+60 depuis le 03/12).
+Meilleure vidéo : SES Terminale (771 vues, 10 likes, 1 commentaire, 2 partages) — la SES Terminale confirme son bon engagement. Maths Première et Histoire-géo Seconde démarrent lentement.
+
+Mise à jour des vidéos du 30/11 au 03/12 (relevé du 12/12) : Histoire-géo Première 661 vues / 14 likes / 2 partages ; Français Seconde 708 / 16 ; Philo Terminale 356 / 11.

@@ -1,0 +1,74 @@
+{
+ "matiere": "Français",
+ "niveau": "Seconde",
+ "fond": "francais.png",
+ "musique": 2,
+ "programme": "Seconde – Objet d'étude « La poésie du Moyen Âge au XVIIIe siècle » : outils d'analyse du poème (versification : alexandrin, césure, rimes, sonnet, enjambement, diérèse ; figures de style), suite de l'objet d'étude abordé fin novembre (cf. quiz du 02/12) – programme de français de seconde, BO spécial n°1 du 22 janvier 2019, en vigueur en 2026-2027 ; dernière semaine de cours avant les vacances de Noël (Onisep)",
+ "questions": [
+  {
+   "q": "Comment appelle-t-on un vers de douze syllabes ?",
+   "options": [
+    "Un décasyllabe",
+    "Un alexandrin",
+    "Un octosyllabe"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Des rimes disposées ABAB sont des rimes…",
+   "options": [
+    "Croisées",
+    "Plates",
+    "Embrassées"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Combien de vers compte un sonnet ?",
+   "options": [
+    "12",
+    "16",
+    "14"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Quand une phrase se poursuit sur le vers suivant, c'est…",
+   "options": [
+    "Une césure",
+    "Un enjambement",
+    "Une rime"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "« Je vis, je meurs ; je me brûle et me noie » (Louise Labé) : quelle figure de style ?",
+   "options": [
+    "Une antithèse",
+    "Une métaphore",
+    "Une litote"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Comment appelle-t-on la pause au milieu d'un alexandrin ?",
+   "options": [
+    "L'hémistiche",
+    "La diérèse",
+    "La césure"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Prononcer « li-on » en deux syllabes au lieu d'une, c'est…",
+   "options": [
+    "Une diérèse",
+    "Une synérèse",
+    "Une élision"
+   ],
+   "bonne": 0
+  }
+ ],
+ "bonus": "Écris un alexandrin sur l'hiver et poste-le en commentaire !",
+ "fin": "réponds en commentaire et abonne-toi pour plus de quiz !"
+}

@@ -1,0 +1,74 @@
+{
+ "matiere": "Histoire-géo",
+ "niveau": "Première",
+ "fond": "histoire-geo.png",
+ "musique": 3,
+ "programme": "Première – Histoire, thème 2 « La France dans l'Europe des nationalités : politique et société (1848-1871) », ch. 2 « L'industrialisation et l'accélération des transformations économiques et sociales en France » (point de passage : les frères Pereire ; charbon, libre-échange de 1860, Le Creusot, loi de 1864, grands magasins, exode rural), chapitre qui suit directement « La difficile entrée dans l'âge démocratique : la Deuxième République et le Second Empire » (cf. quiz du 30/11) – BO spécial n°1 du 22 janvier 2019 ; ordre des chapitres : présentation des IA-IPR de Grenoble, Kartable",
+ "questions": [
+  {
+   "q": "En 1852, quelle banque les frères Pereire fondent-ils ?",
+   "options": [
+    "Le Crédit mobilier",
+    "La Banque de France",
+    "Le Crédit lyonnais"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Quelle source d'énergie domine l'industrialisation au XIXe siècle ?",
+   "options": [
+    "Le pétrole",
+    "Le charbon",
+    "L'électricité"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Avec quel pays la France signe-t-elle un traité de libre-échange en 1860 ?",
+   "options": [
+    "La Prusse",
+    "L'Italie",
+    "Le Royaume-Uni"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Quelle famille dirige les usines du Creusot ?",
+   "options": [
+    "Les Rothschild",
+    "Les Schneider",
+    "Les Peugeot"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Quelle loi de 1864 reconnaît le droit de grève ?",
+   "options": [
+    "La loi Ollivier",
+    "La loi Le Chapelier",
+    "La loi Guizot"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Quel grand magasin parisien Aristide Boucicaut développe-t-il ?",
+   "options": [
+    "Les Galeries Lafayette",
+    "La Samaritaine",
+    "Le Bon Marché"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Comment appelle-t-on le départ des paysans vers les villes ?",
+   "options": [
+    "L'exode rural",
+    "La périurbanisation",
+    "L'émigration"
+   ],
+   "bonne": 0
+  }
+ ],
+ "bonus": "Cite un changement dans la vie des Français causé par l'industrialisation !",
+ "fin": "réponds en commentaire et abonne-toi pour plus de quiz !"
+}

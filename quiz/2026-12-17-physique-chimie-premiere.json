@@ -1,0 +1,74 @@
+{
+ "matiere": "Physique-chimie",
+ "niveau": "Première",
+ "fond": "physique-chimie.png",
+ "musique": 2,
+ "programme": "Première spécialité – Physique-chimie, « Constitution et transformations de la matière », partie 1 « Suivi de l'évolution d'un système, siège d'une transformation » : composition du système initial (concentration, loi de Beer-Lambert) et suivi de l'évolution (oxydoréduction, avancement, réactif limitant, mélange stœchiométrique), partie placée en tête du programme et traitée au premier trimestre – programme de physique-chimie de 1re générale, BO spécial n°1 du 22 janvier 2019, en vigueur en 2026-2027",
+ "questions": [
+  {
+   "q": "Une réaction d'oxydoréduction est un transfert de…",
+   "options": [
+    "Protons",
+    "Électrons",
+    "Neutrons"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Le réactif entièrement consommé en premier est le réactif…",
+   "options": [
+    "Limitant",
+    "En excès",
+    "Spectateur"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Dans quelle unité s'exprime l'avancement x ?",
+   "options": [
+    "En gramme",
+    "En litre",
+    "En mole"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Réactifs introduits dans les proportions de l'équation : le mélange est…",
+   "options": [
+    "Stœchiométrique",
+    "Homogène",
+    "Saturé"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Pour une transformation totale, l'avancement final est égal à…",
+   "options": [
+    "Zéro",
+    "L'avancement maximal",
+    "La masse molaire"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Selon la loi de Beer-Lambert, l'absorbance est proportionnelle à…",
+   "options": [
+    "La masse",
+    "La température",
+    "La concentration"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Un réducteur est une espèce capable de…",
+   "options": [
+    "Céder des électrons",
+    "Capter des électrons",
+    "Céder des neutrons"
+   ],
+   "bonne": 0
+  }
+ ],
+ "bonus": "Donne un exemple d'oxydoréduction dans la vie de tous les jours !",
+ "fin": "réponds en commentaire et abonne-toi pour plus de quiz !"
+}

@@ -33,3 +33,8 @@
 | 2026-12-07 18:00 | SES | Terminale | quiz/2026-12-07-ses-terminale.json |
 | 2026-12-09 18:00 | Physique-chimie | Seconde | quiz/2026-12-09-physique-chimie-seconde.json |
 | 2026-12-10 18:00 | Enseignement scientifique | Première | quiz/2026-12-10-enseignement-scientifique-premiere.json |
+| 2026-12-12 15:00 | SVT | Terminale | quiz/2026-12-12-svt-terminale.json |
+| 2026-12-13 15:00 | Français | Seconde | quiz/2026-12-13-francais-seconde.json |
+| 2026-12-14 18:00 | Histoire-géo | Première | quiz/2026-12-14-histoire-geo-premiere.json |
+| 2026-12-16 18:00 | SES | Seconde | quiz/2026-12-16-ses-seconde.json |
+| 2026-12-17 18:00 | Physique-chimie | Première | quiz/2026-12-17-physique-chimie-premiere.json |

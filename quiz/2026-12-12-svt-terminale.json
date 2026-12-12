@@ -1,0 +1,74 @@
+{
+ "matiere": "SVT",
+ "niveau": "Terminale",
+ "fond": "svt.png",
+ "musique": 1,
+ "programme": "Terminale spécialité SVT – Thème 1A « Génétique et évolution », ch. 1 « L'origine du génotype des individus » (brassages inter- et intrachromosomiques lors de la méiose, test-cross, anomalies de méiose, duplications et familles multigéniques), premier chapitre du programme, traité au premier trimestre – programme de SVT de terminale générale, BO spécial n°8 du 25 juillet 2019, en vigueur en 2026-2027 ; dernière semaine de cours avant les vacances de Noël (19/12/2026, Onisep)",
+ "questions": [
+  {
+   "q": "Le brassage interchromosomique se produit lors de…",
+   "options": [
+    "L'anaphase I",
+    "La mitose",
+    "La fécondation"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Un crossing-over est un échange de fragments entre…",
+   "options": [
+    "Deux gamètes",
+    "Chromosomes homologues",
+    "Deux cellules filles"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Le crossing-over est à l'origine du brassage…",
+   "options": [
+    "Cytoplasmique",
+    "Interchromosomique",
+    "Intrachromosomique"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Pour connaître le génotype d'un individu, on le croise avec un individu…",
+   "options": [
+    "Homozygote récessif",
+    "Hétérozygote",
+    "Homozygote dominant"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Deux gènes indépendants : combien de types de gamètes pour un double hétérozygote ?",
+   "options": [
+    "2",
+    "4",
+    "8"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "La trisomie 21 résulte le plus souvent d'une anomalie de…",
+   "options": [
+    "La mitose",
+    "La réplication",
+    "La méiose"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Des gènes issus de la duplication d'un même gène ancestral forment…",
+   "options": [
+    "Un caryotype",
+    "Une famille multigénique",
+    "Un allèle"
+   ],
+   "bonne": 1
+  }
+ ],
+ "bonus": "Pourquoi deux frères ou sœurs (hors vrais jumeaux) sont-ils génétiquement différents ?",
+ "fin": "réponds en commentaire et abonne-toi pour plus de quiz !"
+}
