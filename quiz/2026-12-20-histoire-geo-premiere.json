@@ -1,0 +1,74 @@
+{
+ "matiere": "Histoire-géo",
+ "niveau": "Première",
+ "fond": "histoire-geo.png",
+ "musique": 1,
+ "programme": "Première – Révision de Noël en histoire : thème 1 « L'Europe face aux révolutions » (Révolution française et Empire ; l'Europe entre restauration et révolution 1814-1848) et thème 2 « La France dans l'Europe des nationalités » ch. 1-2 (IIe République et Second Empire ; industrialisation), chapitres traités depuis la rentrée (cf. quiz des 25/10, 09/11, 30/11 et 14/12) – programme BO spécial n°1 du 22 janvier 2019 ; vacances de Noël du 19/12/2026 au 04/01/2027 (toutes zones, calendrier officiel, onisep.fr)",
+ "questions": [
+  {
+   "q": "En juin 1791, Louis XVI tente de fuir. Où est-il arrêté ?",
+   "options": [
+    "À Valmy",
+    "À Varennes",
+    "À Versailles"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Quelle victoire de septembre 1792 arrête les armées prussiennes ?",
+   "options": [
+    "Valmy",
+    "Austerlitz",
+    "Iéna"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Quelle bataille de 1815 marque la défaite définitive de Napoléon ?",
+   "options": [
+    "Leipzig",
+    "Trafalgar",
+    "Waterloo"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Quel roi est renversé par les Trois Glorieuses en 1830 ?",
+   "options": [
+    "Charles X",
+    "Louis XVIII",
+    "Louis-Philippe"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "En juin 1848, la fermeture des ateliers nationaux provoque…",
+   "options": [
+    "La Commune",
+    "Les journées de Juin",
+    "Le 18 Brumaire"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Comment appelle-t-on le Second Empire dans les années 1860 ?",
+   "options": [
+    "L'Empire autoritaire",
+    "La Restauration",
+    "L'Empire libéral"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Quel moyen de transport bouleverse la France du XIXe siècle ?",
+   "options": [
+    "Le chemin de fer",
+    "L'avion",
+    "L'automobile"
+   ],
+   "bonne": 0
+  }
+ ],
+ "bonus": "Quel événement entre 1789 et 1870 te semble le plus important ? Pourquoi ?",
+ "fin": "réponds en commentaire et abonne-toi pour plus de quiz !"
+}

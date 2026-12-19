@@ -51,7 +51,10 @@ def wrap(text, font, maxw):
         else:
             lines.append(cur); cur = w
     lines.append(cur)
-    # éviter un "?" ou ":" orphelin seul
+    # éviter un "?" ou ":" orphelin seul : on descend le dernier mot de la ligne précédente
+    if len(lines) > 1 and lines[-1] in ("?", "!", ":", ";") and " " in lines[-2]:
+        head, last = lines[-2].rsplit(" ", 1)
+        lines[-2], lines[-1] = head, last + " " + lines[-1]
     return lines
 
 

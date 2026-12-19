@@ -1,0 +1,74 @@
+{
+ "matiere": "Français",
+ "niveau": "Seconde",
+ "fond": "francais.png",
+ "musique": 3,
+ "programme": "Seconde – Révision de Noël : objet d'étude « Le roman et le récit du XVIIIe au XXIe siècle », étudié depuis la rentrée (cf. quiz des 24/10 et 07/11) : genres du récit, auteurs, temps et paroles rapportées – programme de français BO spécial n°1 du 22 janvier 2019 ; vacances de Noël du 19/12/2026 au 04/01/2027 (toutes zones, calendrier officiel, onisep.fr)",
+ "questions": [
+  {
+   "q": "Comment appelle-t-on les premières lignes d'un roman ?",
+   "options": [
+    "L'excipit",
+    "L'incipit",
+    "Le prologue"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "« Candide », de Voltaire, est…",
+   "options": [
+    "Un conte philosophique",
+    "Un roman policier",
+    "Une tragédie"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Qui a écrit « Les Misérables » ?",
+   "options": [
+    "Émile Zola",
+    "Honoré de Balzac",
+    "Victor Hugo"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Dans un récit au passé, l'imparfait sert surtout à…",
+   "options": [
+    "Décrire, l'arrière-plan",
+    "Raconter l'action",
+    "Parler du futur"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Qui a écrit « L'Étranger » ?",
+   "options": [
+    "Jean-Paul Sartre",
+    "Albert Camus",
+    "Marcel Proust"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "« Il dit qu'il viendra demain » : les paroles sont rapportées au…",
+   "options": [
+    "Discours direct",
+    "Discours narrativisé",
+    "Discours indirect"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Un roman qui suit la formation d'un jeune héros est un roman…",
+   "options": [
+    "D'apprentissage",
+    "Épistolaire",
+    "Historique"
+   ],
+   "bonne": 0
+  }
+ ],
+ "bonus": "Quel est le dernier roman que tu as lu ou étudié en classe ?",
+ "fin": "réponds en commentaire et abonne-toi pour plus de quiz !"
+}

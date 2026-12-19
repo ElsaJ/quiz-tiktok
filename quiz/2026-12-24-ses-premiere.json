@@ -1,0 +1,74 @@
+{
+ "matiere": "SES",
+ "niveau": "Première",
+ "fond": "ses.png",
+ "musique": 1,
+ "programme": "Première spécialité SES – Révision de Noël des chapitres du 1er trimestre : « Comment les marchés imparfaitement concurrentiels fonctionnent-ils ? », « Quelles sont les principales défaillances du marché ? », « Quels sont les processus sociaux qui contribuent à la déviance ? » (chap. 4 à 6 de la progression de novembre-décembre, académie de Martinique) – programme BO spécial n°1 du 22 janvier 2019 ; vacances de Noël du 19/12/2026 au 04/01/2027 (toutes zones, calendrier officiel, onisep.fr)",
+ "questions": [
+  {
+   "q": "Une seule entreprise face à de nombreux acheteurs : c'est…",
+   "options": [
+    "Un oligopole",
+    "Un monopole",
+    "Un monopsone"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Un marché dominé par quelques vendeurs est…",
+   "options": [
+    "Un oligopole",
+    "Un monopole",
+    "Un marché atomisé"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Un accord illégal entre entreprises pour fixer les prix est…",
+   "options": [
+    "Une fusion",
+    "Une subvention",
+    "Une entente"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "En France, qui sanctionne les ententes ?",
+   "options": [
+    "L'Autorité de la concurrence",
+    "La Banque de France",
+    "Le Sénat"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Une usine pollue une rivière sans payer : c'est…",
+   "options": [
+    "Une externalité positive",
+    "Une externalité négative",
+    "Un bien collectif"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Un bien non rival et non excluable est un bien…",
+   "options": [
+    "Privé",
+    "De luxe",
+    "Collectif"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Selon H. Becker, la déviance résulte d'un processus d'…",
+   "options": [
+    "Étiquetage",
+    "Intégration",
+    "Imitation"
+   ],
+   "bonne": 0
+  }
+ ],
+ "bonus": "Donne un exemple d'externalité positive !",
+ "fin": "réponds en commentaire et abonne-toi pour plus de quiz !"
+}

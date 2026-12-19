@@ -38,3 +38,8 @@
 | 2026-12-14 18:00 | Histoire-géo | Première | quiz/2026-12-14-histoire-geo-premiere.json |
 | 2026-12-16 18:00 | SES | Seconde | quiz/2026-12-16-ses-seconde.json |
 | 2026-12-17 18:00 | Physique-chimie | Première | quiz/2026-12-17-physique-chimie-premiere.json |
+| 2026-12-19 15:00 | Français | Seconde | quiz/2026-12-19-francais-seconde.json |
+| 2026-12-20 15:00 | Histoire-géo | Première | quiz/2026-12-20-histoire-geo-premiere.json |
+| 2026-12-21 18:00 | Enseignement scientifique | Terminale | quiz/2026-12-21-enseignement-scientifique-terminale.json |
+| 2026-12-23 18:00 | Maths | Seconde | quiz/2026-12-23-maths-seconde.json |
+| 2026-12-24 18:00 | SES | Première | quiz/2026-12-24-ses-premiere.json |

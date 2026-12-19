@@ -1,0 +1,74 @@
+{
+ "matiere": "Maths",
+ "niveau": "Seconde",
+ "fond": "maths.png",
+ "musique": 3,
+ "programme": "Seconde – Nouveau programme 2026, révision de Noël de la partie « Nombres et calculs, algèbre » (arithmétique : nombres premiers ; algèbre : développer, factoriser, identité (a+b)², équations ax+b=cx+d et x²=a, inéquations du premier degré) et des automatismes, travaillés depuis la rentrée (cf. quiz du 26/10) – programme de mathématiques de seconde, arrêté du 26-02-2026, BO n°14 du 2 avril 2026 ; vacances de Noël du 19/12/2026 au 04/01/2027 (toutes zones, calendrier officiel, onisep.fr)",
+ "questions": [
+  {
+   "q": "Lequel de ces nombres est premier ?",
+   "options": [
+    "21",
+    "29",
+    "27"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Quelle est la forme irréductible de 12/18 ?",
+   "options": [
+    "2/3",
+    "4/6",
+    "3/2"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Développer (x + 3)² donne…",
+   "options": [
+    "x² + 9",
+    "x² + 3x + 9",
+    "x² + 6x + 9"
+   ],
+   "bonne": 2
+  },
+  {
+   "q": "Factoriser 3x + 6x² donne…",
+   "options": [
+    "3x(1 + 2x)",
+    "3(x + 6x²)",
+    "9x³"
+   ],
+   "bonne": 0
+  },
+  {
+   "q": "Quelle est la solution de 2x + 3 = x + 7 ?",
+   "options": [
+    "x = 10",
+    "x = 4",
+    "x = 2"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Quelles sont les solutions de x² = 9 ?",
+   "options": [
+    "3 seulement",
+    "−3 et 3",
+    "4,5"
+   ],
+   "bonne": 1
+  },
+  {
+   "q": "Les solutions de −2x > 6 sont les nombres x tels que…",
+   "options": [
+    "x > −3",
+    "x > 3",
+    "x < −3"
+   ],
+   "bonne": 2
+  }
+ ],
+ "bonus": "Cite un nombre premier compris entre 50 et 60 !",
+ "fin": "réponds en commentaire et abonne-toi pour plus de quiz !"
+}

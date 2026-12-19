@@ -125,3 +125,21 @@ Abonnés : 8 586 (05/12) → 8 614 (08/12, dernière valeur disponible), soit +2
 Meilleure vidéo : SES Terminale (771 vues, 10 likes, 1 commentaire, 2 partages) — la SES Terminale confirme son bon engagement. Maths Première et Histoire-géo Seconde démarrent lentement.
 
 Mise à jour des vidéos du 30/11 au 03/12 (relevé du 12/12) : Histoire-géo Première 661 vues / 14 likes / 2 partages ; Français Seconde 708 / 16 ; Philo Terminale 356 / 11.
+
+## Bilan du 19/12/2026 — semaine du 12 au 17 décembre 2026
+
+| Matière | Niveau | Date | Vues | Likes | Commentaires | Partages |
+|---|---|---|---|---|---|---|
+| SVT | Terminale | 2026-12-12 | 479 | 8 | 0 | 0 |
+| Français | Seconde | 2026-12-13 | 576 | 21 | 0 | 0 |
+| Histoire-géo | Première | 2026-12-14 | 278 | 3 | 0 | 0 |
+| SES | Seconde | 2026-12-16 | 294 | 9 | 0 | 0 |
+| Physique-chimie | Première | 2026-12-17 | 279 | 4 | 0 | 0 |
+| **Total** | | | **1 906** | **45** | **0** | **0** |
+
+Abonnés : 8 649 (11/12) → 8 720 (17/12, dernière valeur disponible), soit +71 (+106 depuis le 08/12).
+Meilleure vidéo : Français Seconde (576 vues, 21 likes) — Français Seconde confirme sa régularité. SES Seconde et Physique-chimie Première n'ont que 2-3 jours de recul. Aucun commentaire ni partage cette semaine.
+
+Rattrapage (relevé du 19/12/2026) : Physique-chimie Seconde (09/12) — 476 vues, 8 likes, 0 commentaire, 1 partage ; Enseignement scientifique Première (10/12) — 416 vues, 13 likes, 0 commentaire, 0 partage. Total corrigé de la semaine du 5 au 10/12 : 2 428 vues, 52 likes, 1 commentaire, 3 partages.
+
+Mise à jour des vidéos du 05 au 07/12 (relevé du 19/12) : Maths Première 255 vues / 4 likes ; Histoire-géo Seconde 392 / 11 ; SES Terminale 889 / 15 / 1 commentaire / 2 partages. Mise à jour du 30/11 au 03/12 : Histoire-géo Première 708 / 17 / 2 partages ; Français Seconde 772 / 19 ; Philo Terminale 384 / 14.
